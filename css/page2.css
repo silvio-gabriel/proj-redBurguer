@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #1b1b1b;
+    color: white;
+    font-family: Arial;
+}
+
+.head-section {
+
+    background: #b11226;
+
+    height: 80px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 20px;
+
+}
+
+.imgLogo {
+
+    width: 60px;
+
+    border-radius: 8px;
+
+}
+
+.corpo {
+
+    padding: 40px;
+
+}
+
+.hero-card {
+
+    display: flex;
+
+    gap: 40px;
+
+}
+
+.card {
+
+    background: #111;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    width: 220px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+}
+
+.imgCard {
+
+    width: 200px;
+
+    border-radius: 10px;
+
+}
+
+.preco {
+
+    color: red;
+
+    font-weight: bold;
+
+}
+
+.btn-add {
+
+    margin-top: 10px;
+
+}

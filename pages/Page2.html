@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Red Burguer</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/page2.css">
+
+</head>
+
+<body>
+
+    <nav class="head-section">
+
+        <img class="imgLogo" src="https://via.placeholder.com/60">
+
+        <h1>Red Burguer</h1>
+
+        <button class="btn btn-light" data-bs-toggle="offcanvas" data-bs-target="#carrinho">
+            🛒 Carrinho
+        </button>
+
+    </nav>
+
+
+    <section class="corpo">
+
+        <h2 class="textDescription">Smash Burgers</h2>
+
+        <div class="hero-card">
+
+            <div class="card">
+
+                <img class="imgCard" src="https://via.placeholder.com/200">
+
+                <h3>Duplo Cheddar</h3>
+
+                <p class="preco">19.90</p>
+
+                <button class="btn-add btn btn-danger" data-nome="Duplo Cheddar" data-preco="19.90">
+                    Adicionar
+                </button>
+
+            </div>
+
+
+            <div class="card">
+
+                <img class="imgCard" src="https://via.placeholder.com/200">
+
+                <h3>Cheddar Bacon</h3>
+
+                <p class="preco">22.90</p>
+
+                <button class="btn-add btn btn-danger" data-nome="Cheddar Bacon" data-preco="22.90">
+                    Adicionar
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <div class="modal fade" id="modalIngredientes">
+
+        <div class="modal-dialog">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5>Escolha os ingredientes</h5>
+                </div>
+
+                <div class="modal-body">
+
+                    <label>
+                        <input type="checkbox" value="Bacon"> Bacon
+                    </label><br>
+
+                    <label>
+                        <input type="checkbox" value="Cheddar"> Cheddar
+                    </label><br>
+
+                    <label>
+                        <input type="checkbox" value="Cebola"> Cebola
+                    </label><br>
+
+                    <label>
+                        <input type="checkbox" value="Picles"> Picles
+                    </label>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button id="confirmarItem" class="btn btn-danger">
+                        Adicionar ao carrinho
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="offcanvas offcanvas-end" id="carrinho">
+
+        <div class="offcanvas-header">
+
+            <h5>Carrinho</h5>
+
+            <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+
+        </div>
+
+        <div class="offcanvas-body">
+
+            <ul id="lista-carrinho"></ul>
+
+            <hr>
+
+            <h4>Total: R$ <span id="total">0.00</span></h4>
+
+            <button id="finalizar" class="btn btn-danger w-100">
+                Finalizar Pedido
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../js/page2.js"></script>
+
+</body>
+
+</html>
